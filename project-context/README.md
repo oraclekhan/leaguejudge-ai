@@ -19,6 +19,7 @@ Use it when a teammate starts a new AI session, engineering task, pitch task, sa
 - `PRODUCT_REQUIREMENTS.md`: product roles, workflows, and acceptance criteria.
 - `AI_WORKFLOW.md`: how the AI-generated test functionality should work.
 - `DATA_MODEL.md`: starter data model for engineering.
+- `TECHNICAL_BUILD_PLAN.md`: stack, routes, schema, API endpoints, demo data, build order, mocks, and engineering risks.
 - `DEMO_SCRIPT.md`: recommended demo path for judges.
 - `PITCH_STORY.md`: answers to the hackathon judging questions.
 - `GTM_AND_BUSINESS.md`: customer segmentation, pricing, competition, and GTM.

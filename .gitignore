@@ -1,3 +1,8 @@
 .DS_Store
 outputs/
 deliverables/
+.env
+.env.local
+*.swp
+data/state.json
+uploads/
